@@ -1,0 +1,134 @@
+{
+  "aimId": "000000000",
+  "applicationName": "Test Application One",
+  "projects": [
+    {
+      "project": "Test project one",
+      "services": [
+        {
+          "serviceName": "Test service one",
+          "serviceStatus": "LIVE",
+          "applicationDomain": "INTRANET",
+          "hostingPlatform": "HYDRA",
+          "environments": [
+            {
+              "environmentName": "E2IPC2",
+              "hydraGtm": "testeventgtm-dev.aexp.com",
+              "canonicalNameHydra": "",
+              "ecpGtm": "testevent-dev.aexp.com",
+              "firewallProfile": "",
+              "zones": [
+                {
+                  "zoneName": "Zone X",
+                  "vipName": "testevent-dev.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                },{
+                  "zoneName": "Zone Y",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                }
+              ]
+            },
+            {
+              "environmentName": "E2IPC1",
+              "hydraGtm": "testevent-qa.aexp.com",
+              "canonicalNameHydra": "",
+              "ecpGtm": "testevent-qa.aexp.com",
+              "firewallProfile": "",
+              "zones": [
+                {
+                  "zoneName": "Zone X",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                },
+                {
+                  "zoneName": "Zone C",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                }
+              ]
+            },
+            {
+              "environmentName": "E3IPC2",
+              "hydraGtm": "TESTevent.aexp.com",
+              "canonicalNameHydra": "",
+              "ecpGtm": "",
+              "firewallProfile": "",
+              "zones": [
+                {
+                  "zoneName": "Zone Z",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                },
+                {
+                  "zoneName": "Zone X",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                }
+              ]
+            },
+            {
+              "environmentName": "E3IPC1",
+              "hydraGtm": "testevent.aexp.com",
+              "canonicalNameHydra": "",
+              "ecpGtm": "",
+              "firewallProfile": "",
+              "zones": [
+                {
+                  "zoneName": "Zone B",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                },
+                {
+                  "zoneName": "Zone C",
+                  "vipName": "testevent.aexp.com",
+                  "vipIp": "0.0.0.0",
+                  "f5Device": [],
+                  "firewall": "",
+                  "podCount": 0,
+                  "cpu": { "value": "", "unit": "" },
+                  "memory": { "value": "", "unit": "" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
